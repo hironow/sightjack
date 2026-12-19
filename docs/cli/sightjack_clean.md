@@ -26,20 +26,20 @@ sightjack clean [path] [flags]
 ### Options
 
 ```
-  -h, --help   help for clean
-      --yes    Skip confirmation prompt
+  -h, --help[=true|false]   help for clean
+      --yes[=true|false]    Skip confirmation prompt
 ```
 
 ### Options inherited from parent commands
 
 ```
-  -c, --config string   Config file path (default ".siren/config.yaml")
-  -n, --dry-run         Generate prompts without executing Claude
-  -l, --lang string     Language override (ja/en)
-      --no-color        Disable colored output (respects NO_COLOR env)
-  -o, --output string   Output format: text, json (default "text")
-  -q, --quiet           Suppress all stderr output
-  -v, --verbose         Verbose logging
+  -c, --config string           Config file path (default ".siren/config.yaml")
+  -n, --dry-run[=true|false]    Generate prompts without executing Claude
+  -l, --lang string             Language override (ja/en)
+      --no-color[=true|false]   Disable colored output (respects NO_COLOR env)
+  -o, --output string           Output format: text, json (default "text")
+  -q, --quiet[=true|false]      Suppress all stderr output
+  -v, --verbose[=true|false]    Verbose logging
 ```
 
 ### SEE ALSO

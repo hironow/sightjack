@@ -37,24 +37,24 @@ sightjack rival export reasons [flags]
 ### Options
 
 ```
-      --allow-conflict    Allow best-effort export under same-revision conflict (warns on stderr)
-      --base-dir string   Project base directory for --wave archive resolution (default: cwd)
-      --format string     Output format: markdown|json (default "markdown")
-  -h, --help              help for reasons
-      --input string      Path to a Rival Contract v1 specification D-Mail (.md)
-      --output string     Output file path (default: stdout)
-      --wave string       Wave id to resolve from the local archive (mutually exclusive with --input)
+      --allow-conflict[=true|false]   Allow best-effort export under same-revision conflict (warns on stderr)
+      --base-dir string               Project base directory for --wave archive resolution (default: cwd)
+      --format string                 Output format: markdown|json (default "markdown")
+  -h, --help[=true|false]             help for reasons
+      --input string                  Path to a Rival Contract v1 specification D-Mail (.md)
+      --output string                 Output file path (default: stdout)
+      --wave string                   Wave id to resolve from the local archive (mutually exclusive with --input)
 ```
 
 ### Options inherited from parent commands
 
 ```
-  -c, --config string   Config file path (default ".siren/config.yaml")
-  -n, --dry-run         Generate prompts without executing Claude
-  -l, --lang string     Language override (ja/en)
-      --no-color        Disable colored output (respects NO_COLOR env)
-  -q, --quiet           Suppress all stderr output
-  -v, --verbose         Verbose logging
+  -c, --config string           Config file path (default ".siren/config.yaml")
+  -n, --dry-run[=true|false]    Generate prompts without executing Claude
+  -l, --lang string             Language override (ja/en)
+      --no-color[=true|false]   Disable colored output (respects NO_COLOR env)
+  -q, --quiet[=true|false]      Suppress all stderr output
+  -v, --verbose[=true|false]    Verbose logging
 ```
 
 ### SEE ALSO
