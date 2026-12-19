@@ -33,8 +33,8 @@ sightjack init [path] [flags]
 ### Options
 
 ```
-      --force                 Overwrite existing config (preserves state directories)
-  -h, --help                  help for init
+      --force[=true|false]    Overwrite existing config (preserves state directories)
+  -h, --help[=true|false]     help for init
       --lang string           Language (ja/en) (default "ja")
       --otel-backend string   OTel backend: jaeger, weave
       --otel-entity string    Weave entity/team (required for weave)
@@ -47,12 +47,12 @@ sightjack init [path] [flags]
 ### Options inherited from parent commands
 
 ```
-  -c, --config string   Config file path (default ".siren/config.yaml")
-  -n, --dry-run         Generate prompts without executing Claude
-      --no-color        Disable colored output (respects NO_COLOR env)
-  -o, --output string   Output format: text, json (default "text")
-  -q, --quiet           Suppress all stderr output
-  -v, --verbose         Verbose logging
+  -c, --config string           Config file path (default ".siren/config.yaml")
+  -n, --dry-run[=true|false]    Generate prompts without executing Claude
+      --no-color[=true|false]   Disable colored output (respects NO_COLOR env)
+  -o, --output string           Output format: text, json (default "text")
+  -q, --quiet[=true|false]      Suppress all stderr output
+  -v, --verbose[=true|false]    Verbose logging
 ```
 
 ### SEE ALSO

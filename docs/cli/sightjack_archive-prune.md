@@ -37,23 +37,23 @@ sightjack archive-prune [path] [flags]
 ### Options
 
 ```
-  -d, --days int        Retention days for archive-prune (default 30)
-  -x, --execute         Execute archive pruning (default: dry-run)
-  -h, --help            help for archive-prune
-      --rebuild-index   Rebuild the archive index from existing files
-  -y, --yes             Skip confirmation prompt
+  -d, --days int                     Retention days for archive-prune (default 30)
+  -x, --execute[=true|false]         Execute archive pruning (default: dry-run)
+  -h, --help[=true|false]            help for archive-prune
+      --rebuild-index[=true|false]   Rebuild the archive index from existing files
+  -y, --yes[=true|false]             Skip confirmation prompt
 ```
 
 ### Options inherited from parent commands
 
 ```
-  -c, --config string   Config file path (default ".siren/config.yaml")
-  -n, --dry-run         Generate prompts without executing Claude
-  -l, --lang string     Language override (ja/en)
-      --no-color        Disable colored output (respects NO_COLOR env)
-  -o, --output string   Output format: text, json (default "text")
-  -q, --quiet           Suppress all stderr output
-  -v, --verbose         Verbose logging
+  -c, --config string           Config file path (default ".siren/config.yaml")
+  -n, --dry-run[=true|false]    Generate prompts without executing Claude
+  -l, --lang string             Language override (ja/en)
+      --no-color[=true|false]   Disable colored output (respects NO_COLOR env)
+  -o, --output string           Output format: text, json (default "text")
+  -q, --quiet[=true|false]      Suppress all stderr output
+  -v, --verbose[=true|false]    Verbose logging
 ```
 
 ### SEE ALSO
